@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "612070939470",
+    "project_id": "optilift-app1",
+    "storage_bucket": "optilift-app1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612070939470:android:c5913583707d626b8bdc1f",
+        "android_client_info": {
+          "package_name": "com.adham.optilift"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNcyWNmE_rTqE50xyEybmxk84M9LHi4ug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
